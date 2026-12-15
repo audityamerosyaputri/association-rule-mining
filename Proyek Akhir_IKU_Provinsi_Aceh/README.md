@@ -52,7 +52,7 @@ Kriteria kerja macro-F1 ≥ 0,60 tercapai pada validasi silang tetapi **belum te
 .
 ├── README.md
 ├── requirements.txt
-├── Proyek_Akhir_Data_Mining_IKU_Aceh_CRISP_DM_diperbaiki.ipynb   # notebook utama
+├── Proyek_Akhir_Data_Mining_IKU_Aceh_CRISP_DM.ipynb   # notebook utama
 ├── nilai-indeks-kualitas-udara-kabupaten-kota-di-provinsi-aceh.csv  # dataset
 ├── model_klasifikasi_iku_aceh.joblib   # dibuat otomatis saat notebook dijalankan
 └── gambar_*.png                        # dibuat otomatis saat notebook dijalankan
