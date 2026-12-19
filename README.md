@@ -26,7 +26,7 @@ Repository ini juga memuat proyek akhir mengenai Indikator Kinerja Utama (IKU) P
 | 1 | [Association Rule Mining](./Association%20Rule%20Mining) | Apriori, FP-Growth, Market Basket Analysis, dan analisis aturan asosiasi. |
 | 2 | [Evaluasi Model Klasifikasi](./Evaluasi%20Model%20Klasifikasi) | Pengukuran dan evaluasi performa model klasifikasi. |
 | 3 | [Implementasi Kasus Nyata End-to-End](./Minggu%2013_Implementasi_Kasus_Nyata_End-to-End) | Penerapan tahapan Data Mining pada studi kasus nyata. |
-| 4 | Interpretasi dan Penyajian | Interpretasi hasil analisis dan penyajian informasi. |
+| 4 | [Interpretasi dan Penyajian](./Interpretasi%20dan%20Penyajian) | Interpretasi hasil analisis dan penyajian informasi. |
 | 5 | [Proyek Akhir IKU Provinsi Aceh](./Proyek%20Akhir_IKU_Provinsi_Aceh) | Penerapan Data Mining pada studi kasus IKU Provinsi Aceh. |
 
 ## 📚 Pembahasan Praktikum
@@ -85,6 +85,8 @@ Ruang lingkup pembahasan:
 - Identifikasi temuan utama.
 - Penyampaian kesimpulan dan rekomendasi.
 
+📂 [Buka Folder Interpretasi dan Penyajian](./Interpretasi%20dan%20Penyajian)
+
 ### 5. Proyek Akhir IKU Provinsi Aceh
 
 Proyek akhir ini merupakan penerapan pengetahuan dan metode Data Mining melalui studi kasus Indikator Kinerja Utama (IKU) Provinsi Aceh.
@@ -101,6 +103,7 @@ association-rule-mining/
 ├── Association Rule Mining/
 ├── Evaluasi Model Klasifikasi/
 ├── Minggu 13_Implementasi_Kasus_Nyata_End-to-End/
+├── Interpretasi dan Penyajian/
 ├── Proyek Akhir_IKU_Provinsi_Aceh/
 │
 ├── Code_ARM_Langkah_Praktikum.ipynb
@@ -111,8 +114,6 @@ association-rule-mining/
 ├── transactions_toko_buku.csv
 └── README.md
 ```
-
-Folder Interpretasi dan Penyajian akan ditambahkan pada repository.
 
 ## 📊 Dataset
 
@@ -223,3 +224,5 @@ Program juga dapat dijalankan menggunakan Google Colab.
 **Kelompok 2 – Data Mining**
 
 Program Studi Informatika | Fakultas Teknik
+
+Universitas Negeri Padang © 2026
