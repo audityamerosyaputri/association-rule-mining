@@ -1,163 +1,225 @@
-# Association Rule Mining (Market Basket Analysis)
 
-## 📌 Deskripsi Proyek
+# Data Mining – Kumpulan Praktikum dan Proyek Akhir
 
-Repository ini berisi implementasi dan analisis praktikum **Data Mining** dengan topik *Association Rule Mining (Market Basket Analysis)*.
+## 📌 Deskripsi Repository
 
-Praktikum ini bertujuan untuk menemukan pola hubungan antaritem yang sering dibeli secara bersamaan dalam suatu transaksi menggunakan algoritma Apriori dan FP-Growth.
+Repository ini berisi kumpulan tugas praktikum dan proyek akhir mata kuliah Data Mining pada Program Studi Informatika, Universitas Negeri Padang.
 
-Hasil analisis dapat dimanfaatkan untuk memberikan rekomendasi bisnis, seperti strategi cross-selling, penataan produk, bundling promo, dan rekomendasi produk.
+Kegiatan praktikum mencakup penerapan berbagai metode Data Mining, mulai dari pengolahan data, pencarian pola asosiasi, evaluasi model klasifikasi, implementasi kasus nyata secara end-to-end, hingga interpretasi dan penyajian hasil analisis data.
 
-## 🎯 Tujuan Praktikum
+Repository ini juga memuat proyek akhir mengenai Indikator Kinerja Utama (IKU) Provinsi Aceh sebagai penerapan Data Mining pada studi kasus nyata.
 
-1. Memahami konsep dasar Association Rule Mining dan Market Basket Analysis.
-2. Melakukan encoding data transaksi ke dalam format One-Hot menggunakan TransactionEncoder.
-3. Menerapkan algoritma Apriori untuk menemukan frequent itemset.
-4. Membentuk aturan asosiasi berdasarkan Support, Confidence, dan Lift.
-5. Menganalisis pengaruh nilai minimum support dan minimum confidence.
-6. Membandingkan performa algoritma Apriori dan FP-Growth.
-7. Menginterpretasikan hasil aturan asosiasi menjadi rekomendasi bisnis.
+## 🎯 Tujuan
+
+- Memahami konsep dasar dan tahapan Data Mining.
+- Melakukan eksplorasi dan pengolahan dataset.
+- Menerapkan algoritma Association Rule Mining.
+- Memahami metode evaluasi model klasifikasi.
+- Mengimplementasikan Data Mining pada kasus nyata.
+- Menginterpretasikan dan menyajikan hasil analisis data.
+- Menarik kesimpulan berdasarkan hasil pengolahan data.
+
+## 📂 Daftar Praktikum dan Proyek
+
+| No. | Judul | Pembahasan |
+| --- | --- | --- |
+| 1 | [Association Rule Mining](./Association%20Rule%20Mining) | Apriori, FP-Growth, Market Basket Analysis, dan analisis aturan asosiasi. |
+| 2 | [Evaluasi Model Klasifikasi](./Evaluasi%20Model%20Klasifikasi) | Pengukuran dan evaluasi performa model klasifikasi. |
+| 3 | [Implementasi Kasus Nyata End-to-End](./Minggu%2013_Implementasi_Kasus_Nyata_End-to-End) | Penerapan tahapan Data Mining pada studi kasus nyata. |
+| 4 | Interpretasi dan Penyajian | Interpretasi hasil analisis dan penyajian informasi. |
+| 5 | [Proyek Akhir IKU Provinsi Aceh](./Proyek%20Akhir_IKU_Provinsi_Aceh) | Penerapan Data Mining pada studi kasus IKU Provinsi Aceh. |
+
+## 📚 Pembahasan Praktikum
+
+### 1. Association Rule Mining
+
+Praktikum ini membahas penerapan Association Rule Mining untuk menemukan pola hubungan antaritem dalam suatu transaksi.
+
+Pembahasan meliputi:
+
+- Market Basket Analysis.
+- Pengolahan data transaksi menggunakan One-Hot Encoding.
+- Penerapan algoritma Apriori dan FP-Growth.
+- Pembentukan frequent itemset dan association rules.
+- Pengukuran Support, Confidence, Lift, Leverage, dan Conviction.
+- Analisis pengaruh minimum support dan minimum confidence.
+- Perbandingan algoritma Apriori dan FP-Growth.
+- Visualisasi dan rekomendasi bisnis berdasarkan hasil analisis.
+
+### 2. Evaluasi Model Klasifikasi
+
+Praktikum ini membahas evaluasi performa model klasifikasi untuk mengetahui kemampuan model dalam menghasilkan prediksi.
+
+Pembahasan mencakup konsep:
+
+- Confusion Matrix.
+- Accuracy.
+- Precision.
+- Recall.
+- F1-Score.
+- Interpretasi performa model klasifikasi.
+
+### 3. Implementasi Kasus Nyata End-to-End
+
+Praktikum ini membahas penerapan tahapan Data Mining secara menyeluruh menggunakan studi kasus nyata.
+
+Tahapan yang dipelajari meliputi:
+
+- Identifikasi permasalahan.
+- Pengumpulan dan pemahaman data.
+- Eksplorasi data.
+- Data preprocessing.
+- Penerapan metode Data Mining.
+- Evaluasi hasil analisis.
+- Penarikan kesimpulan.
+
+### 4. Interpretasi dan Penyajian
+
+Praktikum ini berfokus pada pemahaman hasil pengolahan data serta penyampaian informasi yang diperoleh dari proses Data Mining.
+
+Ruang lingkup pembahasan:
+
+- Interpretasi hasil analisis data.
+- Penyajian hasil dalam bentuk tabel dan grafik.
+- Visualisasi informasi.
+- Identifikasi temuan utama.
+- Penyampaian kesimpulan dan rekomendasi.
+
+### 5. Proyek Akhir IKU Provinsi Aceh
+
+Proyek akhir ini merupakan penerapan pengetahuan dan metode Data Mining melalui studi kasus Indikator Kinerja Utama (IKU) Provinsi Aceh.
+
+Proyek ini mencakup pengolahan data, penerapan metode analisis, evaluasi, interpretasi hasil, serta penyusunan laporan akhir sebagai bentuk dokumentasi kegiatan.
+
+📄 [Laporan Akhir Data Mining Kelompok 2](./Kelompok_2_LaporanAkhir_DataMining.pdf)
+
+## 📁 Struktur Repository
+
+```text
+association-rule-mining/
+│
+├── Association Rule Mining/
+├── Evaluasi Model Klasifikasi/
+├── Minggu 13_Implementasi_Kasus_Nyata_End-to-End/
+├── Proyek Akhir_IKU_Provinsi_Aceh/
+│
+├── Code_ARM_Langkah_Praktikum.ipynb
+├── Code_ARM_Tugas_Praktikum.ipynb
+├── Kelompok_2_LaporanAkhir_DataMining.pdf
+├── transactions_arm_praktikum.csv
+├── transactions_arm_praktikum_onehot.csv
+├── transactions_toko_buku.csv
+└── README.md
+```
+
+Folder Interpretasi dan Penyajian akan ditambahkan pada repository.
 
 ## 📊 Dataset
 
-Dataset yang digunakan merupakan data transaksi penjualan yang berisi kumpulan item dalam setiap transaksi.
+Dataset yang digunakan disesuaikan dengan kebutuhan setiap praktikum dan proyek.
 
-Berdasarkan dataset pada modul praktikum, data terdiri dari:
+Beberapa dataset Association Rule Mining yang tersedia:
 
-- Jumlah transaksi: 60 transaksi.
-- Jumlah jenis item: 12 item.
-- Format data: daftar item dalam setiap transaksi.
-- Sumber data: dataset sintetis transaksi toko kelontong.
-
-Jenis item yang digunakan:
-- Roti
-- Mentega
-- Susu
-- Telur
-- Kopi
-- Gula
-- Teh
-- Keju
-- Mie Instan
-- Kecap
-- Sabun
-- Shampo
+| Dataset | Keterangan |
+| --- | --- |
+| transactions_arm_praktikum.csv | Dataset transaksi praktikum. |
+| transactions_arm_praktikum_onehot.csv | Dataset transaksi dalam format One-Hot Encoding. |
+| transactions_toko_buku.csv | Dataset transaksi toko buku untuk studi kasus mandiri. |
 
 ## 🛠️ Tools dan Library
 
-Proyek ini menggunakan beberapa perangkat lunak dan library berikut:
+Perangkat dan library Python yang digunakan atau dapat mendukung kegiatan praktikum:
 
-- Python 3.10 atau lebih baru
-- Jupyter Notebook / Google Colab
+- Python
+- Google Colab
+- Jupyter Notebook
 - Pandas
 - NumPy
-- Mlxtend
 - Matplotlib
+- Seaborn
+- Scikit-learn
+- Mlxtend
+- GitHub
 
-## ⚙️ Metode yang Digunakan
+## 🔄 Alur Data Mining
 
-### 1. Market Basket Analysis
-Digunakan untuk menemukan pola pembelian item yang sering muncul secara bersamaan dalam transaksi.
-
-### 2. Algoritma Apriori
-Digunakan untuk menemukan frequent itemset berdasarkan nilai minimum support.
-
-### 3. Association Rules
-Digunakan untuk membentuk aturan hubungan antaritem dengan memperhatikan nilai support, confidence, dan lift.
-
-### 4. FP-Growth
-Digunakan sebagai algoritma alternatif Apriori untuk menemukan frequent itemset dengan pendekatan FP-Tree.
-
-## 📐 Ukuran Evaluasi
-
-Tiga ukuran utama yang digunakan dalam analisis:
-
-- **Support:** Mengukur seberapa sering suatu item atau kombinasi item muncul dalam seluruh transaksi.
-- **Confidence:** Mengukur tingkat kemungkinan item Y dibeli ketika item X dibeli.
-- **Lift:** Mengukur kekuatan hubungan antara dua item dalam suatu aturan asosiasi.
-
-Interpretasi Lift:
-- Lift > 1: Hubungan positif antaritem.
-- Lift = 1: Tidak terdapat hubungan atau independen.
-- Lift < 1: Hubungan negatif antaritem.
-
-## 📝 Tahapan Praktikum
-
-1. Persiapan dan eksplorasi data transaksi.
-2. Encoding data transaksi menggunakan TransactionEncoder.
-3. Pencarian frequent itemset menggunakan algoritma Apriori.
-4. Pembentukan aturan asosiasi.
-5. Visualisasi hasil aturan asosiasi menggunakan scatter plot dan bar chart.
-6. Interpretasi aturan asosiasi menjadi rekomendasi bisnis.
-7. Eksperimen pengaruh nilai min_support dan min_confidence.
-8. Perbandingan algoritma Apriori dan FP-Growth.
-
-## 🔬 Eksperimen dan Analisis
-
-Praktikum ini mencakup empat tugas utama:
-
-**Tugas 1 – Eksplorasi Ambang Batas**
-- Menganalisis pengaruh perubahan min_support.
-- Menganalisis perubahan min_confidence.
-- Membahas trade-off antara jumlah aturan dan kualitas aturan.
-
-**Tugas 2 – Analisis Mendalam Aturan**
-- Memilih aturan asosiasi yang belum dibahas.
-- Menghitung leverage dan conviction.
-- Memberikan interpretasi bisnis.
-
-**Tugas 3 – Perbandingan Apriori dan FP-Growth**
-- Membandingkan jumlah frequent itemset.
-- Mengukur waktu eksekusi kedua algoritma.
-- Menganalisis efisiensi masing-masing algoritma.
-
-**Tugas 4 – Studi Kasus Mandiri**
-- Menggunakan dataset transaksi sendiri dengan minimal 40 transaksi dan 8 jenis item.
-- Menerapkan seluruh tahapan Association Rule Mining.
-- Membuat visualisasi hasil.
-- Memberikan minimal 3 rekomendasi bisnis berdasarkan aturan asosiasi.
+```mermaid
+flowchart TD
+    A[Identifikasi Permasalahan] --> B[Pengumpulan Data]
+    B --> C[Eksplorasi Data]
+    C --> D[Data Preprocessing]
+    D --> E[Penerapan Metode Data Mining]
+    E --> F[Evaluasi Hasil]
+    F --> G[Interpretasi dan Visualisasi]
+    G --> H[Kesimpulan dan Rekomendasi]
+```
 
 ## 💻 Cara Menjalankan Program
 
-1. Clone repository ini:
+### 1. Clone Repository
 
-   ```bash
-   https://github.com/audityamerosyaputri/association-rule-mining.git
-   ```
+```bash
+git clone https://github.com/audityamerosyaputri/association-rule-mining.git
+```
 
-2. Install library yang dibutuhkan:
+### 2. Masuk ke Direktori Repository
 
-   ```bash
-   pip install pandas numpy matplotlib mlxtend
-   ```
+```bash
+cd association-rule-mining
+```
 
-3. Buka file notebook menggunakan Jupyter Notebook atau Google Colab.
+### 3. Instal Library yang Dibutuhkan
 
-4. Pastikan dataset tersedia sesuai lokasi yang digunakan dalam kode program.
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn mlxtend notebook
+```
 
-5. Jalankan seluruh cell program secara berurutan untuk mendapatkan hasil analisis.
+### 4. Jalankan Jupyter Notebook
 
-## 👥 Anggota Kelompok
+```bash
+jupyter notebook
+```
+
+### 5. Jalankan Praktikum
+
+- Pilih folder praktikum yang ingin dijalankan.
+- Buka file dengan ekstensi `.ipynb`.
+- Pastikan dataset tersedia pada direktori yang sesuai.
+- Jalankan setiap cell secara berurutan.
+- Amati hasil pengolahan, visualisasi, dan evaluasi.
+
+Program juga dapat dijalankan menggunakan Google Colab.
+
+## 👥 Anggota Kelompok 2
 
 | No. | Nama | NIM |
+| --- | --- | --- |
+| 1 | Auditya Merosya Putri | 24343001 |
+| 2 | Muhammad Zahran | 24343077 |
+| 3 | Muhammad Riyad Anwari | 24343044 |
 
-| 1 | [AUDITYA MEROSYA PUTRI] | [24343001] |
+## 🏫 Identitas Akademik
 
-| 2 | [MUHAMMAD ZAHRAN] | [24343077] |
+| Keterangan | Informasi |
+| --- | --- |
+| Universitas | Universitas Negeri Padang |
+| Fakultas | Fakultas Teknik |
+| Departemen | Teknik Elektronika |
+| Program Studi | Informatika |
+| Mata Kuliah | Data Mining |
+| Kelompok | 2 |
+| Tahun | 2026 |
 
-| 3 | [MUHAMMAD RIYAD ANWARI] | [24343044] |
+## 📖 Referensi
 
-## 🏫 Identitas Praktikum
+- Modul Praktikum Data Mining, Program Studi Informatika, Universitas Negeri Padang.
+- [Python Documentation](https://docs.python.org/3/)
+- [Pandas Documentation](https://pandas.pydata.org/docs/)
+- [Scikit-learn Documentation](https://scikit-learn.org/stable/)
+- [Mlxtend Documentation](https://rasbt.github.io/mlxtend/)
 
-- Universitas: Universitas Negeri Padang
-- Fakultas: Fakultas Teknik
-- Departemen: Teknik Elektronika
-- Program Studi: Informatika
-- Mata Kuliah: Data Mining
-- Topik: Association Rule Mining (Market Basket Analysis)
-- Tahun: 2026
+---
 
-## 📚 Referensi
+**Kelompok 2 – Data Mining**
 
-Modul Praktikum Data Mining – Association Rule Mining (Market Basket Analysis), Program Studi Informatika, Universitas Negeri Padang, 2026.
-
+Program Studi Informatika | Fakultas Teknik
